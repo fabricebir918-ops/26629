@@ -1,3 +1,4 @@
+SET search_path TO public;
 
 -- DBMS Assignment Queries
 -- These queries demonstrate the required data retrieval operations
